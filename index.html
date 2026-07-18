@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://fonts.googleapis.com https://fonts.gstatic.com; img-src 'self' data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self';">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+
+    <!-- SEO -->
+    <title>MedIstanbul Premium | Luxury Medical Center in Istanbul</title>
+    <meta name="description" content="MedIstanbul Premium - World-class luxury medical center in Istanbul offering advanced healthcare, cosmetic surgery, dental excellence, and wellness treatments.">
+    <meta name="keywords" content="luxury clinic Istanbul, medical tourism Turkey, cosmetic surgery Istanbul, dental implants Turkey">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">
+                <svg viewBox="0 0 60 60" class="preloader-icon">
+                    <circle cx="30" cy="30" r="28" stroke="url(#preGrad)" stroke-width="2" fill="none" class="preloader-circle"/>
+                    <path d="M30 15 L30 45 M20 30 L40 30" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                    <defs>
+                        <linearGradient id="preGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4a9eff"/>
+                            <stop offset="100%" style="stop-color:#0066cc"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <div class="preloader-text">MedIstanbul</div>
+            <div class="preloader-bar"><div class="preloader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <svg viewBox="0 0 40 40" class="logo-icon">
+                    <circle cx="20" cy="20" r="18" stroke="url(#logoGrad)" stroke-width="1.5" fill="none"/>
+                    <path d="M20 10 L20 30 M13 20 L27 20" stroke="#4a9eff" stroke-width="2.5" stroke-linecap="round"/>
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4a9eff"/>
+                            <stop offset="100%" style="stop-color:#0052a3"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Med<span class="logo-accent">Istanbul</span></span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#about" class="nav-link" data-i18n="nav_about">About Us</a>
+                <a href="#services" class="nav-link" data-i18n="nav_services">Services</a>
+                <a href="#doctors" class="nav-link" data-i18n="nav_doctors">Our Doctors</a>
+                <a href="#testimonials" class="nav-link" data-i18n="nav_testimonials">Testimonials</a>
+                <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="tr">TR</button>
+                    <button class="lang-btn" data-lang="ar">AR</button>
+                </div>
+                <a href="#contact" class="nav-cta" data-i18n="nav_cta">Book Now</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#about" class="mobile-link" data-i18n="nav_about">About Us</a>
+            <a href="#services" class="mobile-link" data-i18n="nav_services">Services</a>
+            <a href="#doctors" class="mobile-link" data-i18n="nav_doctors">Our Doctors</a>
+            <a href="#testimonials" class="mobile-link" data-i18n="nav_testimonials">Testimonials</a>
+            <a href="#contact" class="mobile-link" data-i18n="nav_contact">Contact</a>
+            <a href="#contact" class="mobile-cta" data-i18n="nav_cta">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            webkit-playsinline
+            preload="metadata"
+            disablepictureinpicture
+            aria-hidden="true"
+        >
+            <source src="./Create_a_cinematic_ultra_real.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-i18n="hero_badge">★ #1 Luxury Medical Center in Istanbul</div>
+            <h1 class="hero-title">
+                <span class="hero-line" data-i18n="hero_title_1">Where Science Meets</span>
+                <span class="hero-line hero-gradient" data-i18n="hero_title_2">Luxury & Excellence</span>
+            </h1>
+            <p class="hero-desc" data-i18n="hero_desc">Experience world-class medical care in the heart of Istanbul. Advanced technology, renowned specialists, and the finest hospitality — all in one destination.</p>
+            <div class="hero-actions">
+                <a href="#services" class="btn-primary" data-i18n="hero_cta1">
+                    <span>Explore Services</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#contact" class="btn-secondary" data-i18n="hero_cta2">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    <span>Free Consultation</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="15000">0</span>
+                    <span class="stat-label" data-i18n="stat_patients">Happy Patients</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span>
+                    <span class="stat-label" data-i18n="stat_doctors">Expert Doctors</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="25">0</span>
+                    <span class="stat-label" data-i18n="stat_years">Years of Excellence</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label" data-i18n="stat_satisfaction">Patient Satisfaction</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-placeholder">
+                            <img src="images/doctor_patient.jpg" alt="Doctor consulting with a patient in a luxury clinic" style="width:100%; height:auto; display:block; border-radius:20px;">
+                        </div>
+                        <div class="about-float-card card-1">
+                            <div class="float-icon">🏥</div>
+                            <div class="float-text">
+                                <strong data-i18n="about_float1_title">JCI Accredited</strong>
+                                <span data-i18n="about_float1_desc">International Standard</span>
+                            </div>
+                        </div>
+                        <div class="about-float-card card-2">
+                            <div class="float-icon">🌍</div>
+                            <div class="float-text">
+                                <strong data-i18n="about_float2_title">80+ Countries</strong>
+                                <span data-i18n="about_float2_desc">Global Patients</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag" data-i18n="about_tag">About MedIstanbul</span>
+                    <h2 class="section-title" data-i18n="about_title">Redefining Healthcare at the Crossroads of East & West</h2>
+                    <p class="section-text" data-i18n="about_text1">Nestled in the vibrant heart of Istanbul, MedIstanbul Premium stands as a beacon of medical excellence, blending cutting-edge technology with the warmth of Turkish hospitality.</p>
+                    <p class="section-text" data-i18n="about_text2">Our state-of-the-art facility features the latest medical equipment, private suites with Bosphorus views, and a dedicated international patient coordination team fluent in over 15 languages.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <div>
+                                <strong data-i18n="about_feat1_title">JCI Accredited</strong>
+                                <span data-i18n="about_feat1_desc">Gold standard certification</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <div>
+                                <strong data-i18n="about_feat2_title">24/7 Care</strong>
+                                <span data-i18n="about_feat2_desc">Round-the-clock service</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <div>
+                                <strong data-i18n="about_feat3_title">Global Reach</strong>
+                                <span data-i18n="about_feat3_desc">Patients from 80+ countries</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                            </div>
+                            <div>
+                                <strong data-i18n="about_feat4_title">VIP Suites</strong>
+                                <span data-i18n="about_feat4_desc">Luxury accommodation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="services_tag">Our Expertise</span>
+                <h2 class="section-title" data-i18n="services_title">Premium Medical Services</h2>
+                <p class="section-subtitle" data-i18n="services_subtitle">From advanced surgical procedures to rejuvenating wellness programs, we provide comprehensive healthcare solutions with unparalleled luxury.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-image-wrap">
+                        <img src="images/cosmetic_surgery.jpg" alt="Cosmetic Surgery" class="service-img">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="20" r="10" stroke="currentColor" stroke-width="2"/><path d="M16 52c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M32 14v12M26 20h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 data-i18n="service1_title">Cosmetic Surgery</h3>
+                        <p data-i18n="service1_desc">Rhinoplasty, facelifts, liposuction, and body contouring performed by world-renowned plastic surgeons.</p>
+                        <a href="#contact" class="service-link" data-i18n="service_link">Learn More →</a>
+                    </div>
+                </div>
+                <div class="service-card featured" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-badge" data-i18n="service_popular">Most Popular</div>
+                    <div class="service-image-wrap">
+                        <img src="images/dental_excellence.jpg" alt="Dental Excellence" class="service-img">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 64 64" fill="none"><rect x="12" y="22" width="40" height="24" rx="4" stroke="currentColor" stroke-width="2"/><path d="M22 22V18a10 10 0 0120 0v4" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="34" r="4" stroke="currentColor" stroke-width="2"/><path d="M32 38v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 data-i18n="service2_title">Dental Excellence</h3>
+                        <p data-i18n="service2_desc">Hollywood Smile, dental implants, veneers, and full-mouth restoration with premium materials and digital planning.</p>
+                        <a href="#contact" class="service-link" data-i18n="service_link">Learn More →</a>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image-wrap">
+                        <img src="images/hair_transplant.jpg" alt="Hair Transplant" class="service-img">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 64 64" fill="none"><path d="M32 8C18.745 8 8 18.745 8 32s10.745 24 24 24 24-10.745 24-24S45.255 8 32 8z" stroke="currentColor" stroke-width="2"/><path d="M24 28c0-4.418 3.582-8 8-8s8 3.582 8 8v2c0 4.418-3.582 8-8 8s-8-3.582-8-8v-2z" stroke="currentColor" stroke-width="2"/><path d="M20 44c2-4 6.5-7 12-7s10 3 12 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 data-i18n="service3_title">Hair Transplant</h3>
+                        <p data-i18n="service3_desc">FUE & DHI hair transplant techniques with the latest technology, natural results guaranteed by expert surgeons.</p>
+                        <a href="#contact" class="service-link" data-i18n="service_link">Learn More →</a>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-image-wrap">
+                        <img src="images/eye_surgery.jpg" alt="Eye Surgery" class="service-img">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 64 64" fill="none"><path d="M32 8l6 12h14l-11 9 4 13-13-8-13 8 4-13-11-9h14z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3 data-i18n="service4_title">Eye Surgery</h3>
+                        <p data-i18n="service4_desc">LASIK, cataract surgery, and advanced ophthalmic treatments using state-of-the-art laser technology.</p>
+                        <a href="#contact" class="service-link" data-i18n="service_link">Learn More →</a>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-image-wrap">
+                        <img src="images/orthopedics.jpg" alt="Orthopedics" class="service-img">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 64 64" fill="none"><path d="M32 12a8 8 0 018 8v4a8 8 0 01-16 0v-4a8 8 0 018-8z" stroke="currentColor" stroke-width="2"/><path d="M20 36h24M32 36v16M24 52h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 data-i18n="service5_title">Orthopedics</h3>
+                        <p data-i18n="service5_desc">Joint replacement, spine surgery, sports medicine, and physical therapy with cutting-edge robotic assistance.</p>
+                        <a href="#contact" class="service-link" data-i18n="service_link">Learn More →</a>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-image-wrap">
+                        <img src="images/wellness.jpg" alt="Wellness & Anti-Aging" class="service-img">
+                    </div>
+                    <div class="service-card-content">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 64 64" fill="none"><path d="M32 56c-13.255 0-24-10.745-24-24S18.745 8 32 8s24 10.745 24 24-10.745 24-24 24z" stroke="currentColor" stroke-width="2"/><path d="M22 32c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10-10-4.477-10-10z" stroke="currentColor" stroke-width="2"/><path d="M32 26v12M26 32h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 data-i18n="service6_title">Wellness & Anti-Aging</h3>
+                        <p data-i18n="service6_desc">IV therapy, regenerative medicine, stem cell treatments, and personalized anti-aging programs.</p>
+                        <a href="#contact" class="service-link" data-i18n="service_link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Istanbul Section -->
+    <section id="istanbul" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="istanbul_tag">Why Istanbul?</span>
+                <h2 class="section-title" data-i18n="istanbul_title">The World's Premier Medical Destination</h2>
+            </div>
+            <div class="istanbul-grid">
+                <div class="istanbul-card">
+                    <div class="istanbul-number">01</div>
+                    <h3 data-i18n="istanbul1_title">Strategic Location</h3>
+                    <p data-i18n="istanbul1_desc">At the crossroads of Europe and Asia, Istanbul is accessible within 4 hours from most major cities worldwide.</p>
+                </div>
+                <div class="istanbul-card">
+                    <div class="istanbul-number">02</div>
+                    <h3 data-i18n="istanbul2_title">Cost Advantage</h3>
+                    <p data-i18n="istanbul2_desc">Save up to 70% compared to the US and Europe while receiving the same quality of care and premium experience.</p>
+                </div>
+                <div class="istanbul-card">
+                    <div class="istanbul-number">03</div>
+                    <h3 data-i18n="istanbul3_title">Rich Heritage</h3>
+                    <p data-i18n="istanbul3_desc">Combine your medical journey with exploring one of the world's most magnificent cities and its timeless culture.</p>
+                </div>
+                <div class="istanbul-card">
+                    <div class="istanbul-number">04</div>
+                    <h3 data-i18n="istanbul4_title">World-Class Facilities</h3>
+                    <p data-i18n="istanbul4_desc">Turkey ranks among the top 10 countries globally for healthcare infrastructure and medical tourism.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="doctors_tag">Meet Our Team</span>
+                <h2 class="section-title" data-i18n="doctors_title">World-Renowned Specialists</h2>
+                <p class="section-subtitle" data-i18n="doctors_subtitle">Our distinguished team of physicians brings decades of experience and international recognition to every patient interaction.</p>
+            </div>
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <svg viewBox="0 0 300 360" fill="none">
+                            <rect width="300" height="360" rx="16" fill="url(#doc1Grad)"/>
+                            <circle cx="150" cy="130" r="50" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="rgba(255,255,255,0.05)"/>
+                            <path d="M130 130 Q150 100 170 130" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none"/>
+                            <circle cx="140" cy="122" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="160" cy="122" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <rect x="100" y="190" width="100" height="120" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                            <defs>
+                                <linearGradient id="doc1Grad" x1="0" y1="0" x2="300" y2="360">
+                                    <stop offset="0%" stop-color="#0d2847"/>
+                                    <stop offset="100%" stop-color="#1a4a8a"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Prof. Dr. Mehmet Yılmaz</h3>
+                        <span class="doctor-spec" data-i18n="doc1_spec">Cosmetic & Reconstructive Surgery</span>
+                        <p class="doctor-exp" data-i18n="doc1_exp">20+ Years Experience | Harvard Fellow</p>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <svg viewBox="0 0 300 360" fill="none">
+                            <rect width="300" height="360" rx="16" fill="url(#doc2Grad)"/>
+                            <circle cx="150" cy="130" r="50" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="rgba(255,255,255,0.05)"/>
+                            <path d="M130 130 Q150 100 170 130" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none"/>
+                            <circle cx="140" cy="122" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="160" cy="122" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <rect x="100" y="190" width="100" height="120" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                            <defs>
+                                <linearGradient id="doc2Grad" x1="0" y1="0" x2="300" y2="360">
+                                    <stop offset="0%" stop-color="#0a2040"/>
+                                    <stop offset="100%" stop-color="#164078"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Ayşe Kara</h3>
+                        <span class="doctor-spec" data-i18n="doc2_spec">Dental Aesthetics & Implantology</span>
+                        <p class="doctor-exp" data-i18n="doc2_exp">15+ Years Experience | NYU Graduate</p>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <svg viewBox="0 0 300 360" fill="none">
+                            <rect width="300" height="360" rx="16" fill="url(#doc3Grad)"/>
+                            <circle cx="150" cy="130" r="50" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="rgba(255,255,255,0.05)"/>
+                            <path d="M130 130 Q150 100 170 130" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none"/>
+                            <circle cx="140" cy="122" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="160" cy="122" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <rect x="100" y="190" width="100" height="120" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                            <defs>
+                                <linearGradient id="doc3Grad" x1="0" y1="0" x2="300" y2="360">
+                                    <stop offset="0%" stop-color="#0b2550"/>
+                                    <stop offset="100%" stop-color="#1d5090"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Prof. Dr. Emre Demir</h3>
+                        <span class="doctor-spec" data-i18n="doc3_spec">Hair Transplant & Dermatology</span>
+                        <p class="doctor-exp" data-i18n="doc3_exp">18+ Years Experience | ISHRS Member</p>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <svg viewBox="0 0 300 360" fill="none">
+                            <rect width="300" height="360" rx="16" fill="url(#doc4Grad)"/>
+                            <circle cx="150" cy="130" r="50" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="rgba(255,255,255,0.05)"/>
+                            <path d="M130 130 Q150 100 170 130" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none"/>
+                            <circle cx="140" cy="122" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="160" cy="122" r="3" fill="rgba(255,255,255,0.3)"/>
+                            <rect x="100" y="190" width="100" height="120" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                            <defs>
+                                <linearGradient id="doc4Grad" x1="0" y1="0" x2="300" y2="360">
+                                    <stop offset="0%" stop-color="#0e2d55"/>
+                                    <stop offset="100%" stop-color="#1f558f"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Fatma Özkan</h3>
+                        <span class="doctor-spec" data-i18n="doc4_spec">Ophthalmology & Laser Surgery</span>
+                        <p class="doctor-exp" data-i18n="doc4_exp">12+ Years Experience | ESCRS Fellow</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="testimonials_tag">Patient Stories</span>
+                <h2 class="section-title" data-i18n="testimonials_title">What Our Patients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text" data-i18n="test1_text">"The level of care and luxury at MedIstanbul exceeded all my expectations. From the airport pickup to the VIP suite, every detail was perfect. My dental transformation is incredible!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div>
+                            <strong>Sarah Mitchell</strong>
+                            <span data-i18n="test1_origin">London, UK — Dental Veneers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text" data-i18n="test2_text">"أفضل تجربة طبية في حياتي. الأطباء محترفون للغاية والرعاية كانت استثنائية. أنصح الجميع بزيارة ميد إسطنبول."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">أ</div>
+                        <div>
+                            <strong>أحمد الراشد</strong>
+                            <span data-i18n="test2_origin">Dubai, UAE — Rhinoplasty</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text" data-i18n="test3_text">"Harika bir deneyimdi! Saç ekimi sonuçlarım mükemmel. Doktorlar çok ilgili ve profesyonel. MedIstanbul'u herkese tavsiye ederim."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <strong>Marco Rossi</strong>
+                            <span data-i18n="test3_origin">Rome, Italy — Hair Transplant</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="process_tag">Your Journey</span>
+                <h2 class="section-title" data-i18n="process_title">Seamless Treatment Process</h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="process-number">01</div>
+                    <div class="process-line"></div>
+                    <h3 data-i18n="process1_title">Free Consultation</h3>
+                    <p data-i18n="process1_desc">Share your goals and receive a personalized treatment plan with transparent pricing from our specialists.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">02</div>
+                    <div class="process-line"></div>
+                    <h3 data-i18n="process2_title">Travel & Arrival</h3>
+                    <p data-i18n="process2_desc">We handle everything — VIP airport transfer, luxury hotel accommodation, and personal translator.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">03</div>
+                    <div class="process-line"></div>
+                    <h3 data-i18n="process3_title">Treatment</h3>
+                    <p data-i18n="process3_desc">World-class medical care in our state-of-the-art facility with comprehensive post-operative support.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">04</div>
+                    <h3 data-i18n="process4_title">Recovery & Follow-up</h3>
+                    <p data-i18n="process4_desc">Recover in luxury with 24/7 medical monitoring and lifetime follow-up care from anywhere in the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag" data-i18n="contact_tag">Get in Touch</span>
+                    <h2 class="section-title" data-i18n="contact_title">Start Your Journey Today</h2>
+                    <p class="section-text" data-i18n="contact_text">Get a free consultation and personalized treatment plan. Our international patient coordinators are available 24/7.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <strong data-i18n="contact_phone_label">Phone / WhatsApp</strong>
+                                <span>+90 212 555 0199</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <strong data-i18n="contact_email_label">Email</strong>
+                                <span>info@medistanbul.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <strong data-i18n="contact_address_label">Address</strong>
+                                <span data-i18n="contact_address">Nişantaşı, Teşvikiye Cad. No:42, Şişli, Istanbul</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trust-badges">
+                        <div class="badge">🏆 JCI</div>
+                        <div class="badge">🔒 HIPAA</div>
+                        <div class="badge">✅ ISO 9001</div>
+                        <div class="badge">🌍 MTQUA</div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap">
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <h3 data-i18n="form_title">Free Consultation Request</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" data-i18n="form_name">Full Name</label>
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                            </div>
+                            <div class="form-group">
+                                <label for="email" data-i18n="form_email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone" data-i18n="form_phone">Phone / WhatsApp</label>
+                                <input type="tel" id="phone" name="phone" placeholder=" ">
+                            </div>
+                            <div class="form-group">
+                                <label for="service" data-i18n="form_service">Service of Interest</label>
+                                <select id="service" name="service">
+                                    <option value="" data-i18n="form_select">Select a service...</option>
+                                    <option value="cosmetic" data-i18n="service1_title">Cosmetic Surgery</option>
+                                    <option value="dental" data-i18n="service2_title">Dental Excellence</option>
+                                    <option value="hair" data-i18n="service3_title">Hair Transplant</option>
+                                    <option value="eye" data-i18n="service4_title">Eye Surgery</option>
+                                    <option value="ortho" data-i18n="service5_title">Orthopedics</option>
+                                    <option value="wellness" data-i18n="service6_title">Wellness & Anti-Aging</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="form_message">Your Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+                        </div>
+                        <button type="submit" class="form-submit" data-i18n="form_submit">
+                            Send Request
+                        </button>
+                        <p class="form-privacy" data-i18n="form_privacy">🔒 Your data is encrypted and protected. We respect your privacy.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <svg viewBox="0 0 40 40" class="logo-icon">
+                            <circle cx="20" cy="20" r="18" stroke="url(#footLogoGrad)" stroke-width="1.5" fill="none"/>
+                            <path d="M20 10 L20 30 M13 20 L27 20" stroke="#4a9eff" stroke-width="2.5" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="footLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4a9eff"/>
+                                    <stop offset="100%" style="stop-color:#0052a3"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span class="logo-text">Med<span class="logo-accent">Istanbul</span></span>
+                    </a>
+                    <p class="footer-desc" data-i18n="footer_desc">World-class luxury medical center in the heart of Istanbul, where cutting-edge science meets unparalleled hospitality.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_services">Services</h4>
+                    <a href="#services" data-i18n="service1_title">Cosmetic Surgery</a>
+                    <a href="#services" data-i18n="service2_title">Dental Excellence</a>
+                    <a href="#services" data-i18n="service3_title">Hair Transplant</a>
+                    <a href="#services" data-i18n="service4_title">Eye Surgery</a>
+                    <a href="#services" data-i18n="service5_title">Orthopedics</a>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_company">Company</h4>
+                    <a href="#about" data-i18n="nav_about">About Us</a>
+                    <a href="#doctors" data-i18n="nav_doctors">Our Doctors</a>
+                    <a href="#testimonials" data-i18n="nav_testimonials">Testimonials</a>
+                    <a href="#contact" data-i18n="nav_contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_contact">Contact</h4>
+                    <a href="tel:+902125550199">+90 212 555 0199</a>
+                    <a href="mailto:info@medistanbul.com">info@medistanbul.com</a>
+                    <a href="#" data-i18n="contact_address">Nişantaşı, Istanbul</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 MedIstanbul Premium. <span data-i18n="footer_rights">All rights reserved.</span></p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                    <a href="#" aria-label="Facebook" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M13.232 10.232L20 4"/></svg>
+                    </a>
+                    <a href="#" aria-label="YouTube" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="4"/><polygon points="10,8 16,12 10,16" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/902125550199" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
